@@ -1,0 +1,21 @@
+# Configuração local (caminhos reais)
+.env
+
+# Dados: nunca versionar (os exemplos são gerados por gerar_dados_exemplo.py)
+exemplos/
+*.csv
+*.xlsx
+*.xls
+
+# PyInstaller
+build/
+dist/
+*.spec
+*.exe
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
