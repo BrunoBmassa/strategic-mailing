@@ -2,6 +2,13 @@
 
 > **EN:** Python desktop app that builds the daily work base of a collection operation by crossing the daily portfolio file with nine auxiliary bases, delivering one Excel file ready for the dialer, WhatsApp/SMS campaigns and supervision.
 
+![App processando as 10 bases de exemplo e exportando a base do dia.](docs/app.png)
+<sub>App processando as 10 bases de exemplo e exportando a base do dia.</sub>
+
+![Base de saída: uma linha por contrato, com as marcações cruzadas das bases auxiliares (recorte de colunas).](docs/planilha.png)
+<sub>Base de saída: uma linha por contrato, com as marcações cruzadas das bases auxiliares (recorte de colunas).</sub>
+
+
 Aplicativo desktop em Python que monta, todo dia, a base de trabalho de uma operação de cobrança. Ele parte da **remessa diária** da carteira e cruza cada contrato com **nove bases auxiliares**, entregando um único Excel pronto para discador, listas manuais, campanhas de WhatsApp/SMS e para o acompanhamento de supervisão e monitoria.
 
 Nasceu como tradução de um conjunto de macros VBA. Um processamento que dependia de várias planilhas abertas e de passos manuais virou um executável de um clique, que leva poucos minutos.
